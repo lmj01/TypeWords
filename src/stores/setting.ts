@@ -71,9 +71,9 @@ export const DefaultSettingState = (): SettingState => ({
   ignoreCase: true,
   allowWordTip: true,
   fontSize: {
-    articleForeignFontSize: 48,
+    articleForeignFontSize: 150,
     articleTranslateFontSize: 20,
-    wordForeignFontSize: 48,
+    wordForeignFontSize: 250,
     wordTranslateFontSize: 20,
   },
   waitTimeForChangeWord: 300,

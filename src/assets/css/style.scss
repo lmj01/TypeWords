@@ -32,7 +32,7 @@
 
   --practice-wrapper-translateX: 1px;
   --article-width: 50vw;
-  --toolbar-width: 700rem;
+  --toolbar-width: 80vw;
   --toolbar-height: 54rem;
   --panel-width: 400rem;
   --space: 20rem;
@@ -85,7 +85,7 @@ html.dark {
 @media (max-width: 1680px) {
   :root {
     --practice-wrapper-translateX: -12vw;
-    --toolbar-width: 40vw;
+    --toolbar-width: 60vw;
     --article-width: 60vw;
     --panel-width: 380rem;
     --toolbar-height: 48rem;

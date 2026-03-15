@@ -232,8 +232,11 @@ defineExpose({del, showWord, hideWord, play})
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  //justify-content: center;
   word-break: break-word;
+
+  height: 100%;
+  justify-content: space-evenly;
 
   .phonetic, .translate {
     font-size: 20rem;
@@ -247,9 +250,9 @@ defineExpose({del, showWord, hideWord, play})
   }
 
   .translate {
-    position: absolute;
+    //position: absolute;
     transform: translateY(-50%);
-    margin-bottom: 90rem;
+    //margin-bottom: 90rem;
     color: var(--color-font-2);
 
     &:hover {
